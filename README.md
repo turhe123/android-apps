@@ -1,4 +1,4 @@
-# 11 free, open-source Android apps
+# 16 free, open-source Android apps
 
 Small everyday Android apps with no ads, no trackers, no accounts and no internet permission. Every app is free, MIT licensed, works offline and runs on Android 8 or newer. Each one is a free alternative to an ad-supported or paywalled app you may already know.
 
@@ -25,24 +25,28 @@ The most downloaded and starred apps so far. The full catalog is below.
 
 ## Contents
 
-- [Calculators & Converters](#calculators-converters) (3)
-- [Timers & Clocks](#timers-clocks) (2)
+- [Calculators & Converters](#calculators-converters) (5)
+- [Timers & Clocks](#timers-clocks) (4)
 - [Notes & Lists](#notes-lists) (2)
 - [Health & Habits](#health-habits) (2)
-- [Money & Shopping](#money-shopping) (2)
+- [Money & Shopping](#money-shopping) (3)
 
 ## Calculators & Converters
 
 | | App | What it does | Free alternative to | Links |
 |---|---|---|---|---|
 | <img src="https://turhe123.github.io/easy-percent-calc/icon.svg" width="28" alt=""> | **[Easy Percent Calculator](https://github.com/turhe123/easy-percent-calc)** | Answer the common percentage questions: percent of, what percent, increase and decrease. | Percentage Calculator apps on Google Play | [Website](https://turhe123.github.io/easy-percent-calc/) · [APK](https://github.com/turhe123/easy-percent-calc/releases/latest/download/easy-percent-calc.apk) · [Obtainium](https://apps.obtainium.imranr.dev/redirect?r=obtainium://add/https://github.com/turhe123/easy-percent-calc) |
+| <img src="https://turhe123.github.io/exact-age-calculator/icon.svg" width="28" alt=""> | **[Exact Age Calculator](https://github.com/turhe123/exact-age-calculator)** | Enter a birth date and see exact age in years, months and days plus days to the next birthday. | Age Calculator by Date Wise and similar | [Website](https://turhe123.github.io/exact-age-calculator/) · [APK](https://github.com/turhe123/exact-age-calculator/releases/latest/download/exact-age-calculator.apk) · [Obtainium](https://apps.obtainium.imranr.dev/redirect?r=obtainium://add/https://github.com/turhe123/exact-age-calculator) |
 | <img src="https://turhe123.github.io/loan-payment-planner/icon.svg" width="28" alt=""> | **[Loan Payment Planner](https://github.com/turhe123/loan-payment-planner)** | Enter loan amount, rate and years to see the monthly payment, total interest and a payment schedule. | EMI Calculator and Loan Calculator apps such as EMI Calculator - Loan Planner | [Website](https://turhe123.github.io/loan-payment-planner/) · [APK](https://github.com/turhe123/loan-payment-planner/releases/latest/download/loan-payment-planner.apk) · [Obtainium](https://apps.obtainium.imranr.dev/redirect?r=obtainium://add/https://github.com/turhe123/loan-payment-planner) |
 | <img src="https://turhe123.github.io/quick-unit-convert/icon.svg" width="28" alt=""> | **[Quick Unit Convert](https://github.com/turhe123/quick-unit-convert)** | Convert length, weight, temperature, volume and more instantly, offline and without ads. | Unit Converter apps such as Unit Converter by Smart Tools and Convert Units | [Website](https://turhe123.github.io/quick-unit-convert/) · [APK](https://github.com/turhe123/quick-unit-convert/releases/latest/download/quick-unit-convert.apk) · [Obtainium](https://apps.obtainium.imranr.dev/redirect?r=obtainium://add/https://github.com/turhe123/quick-unit-convert) |
+| <img src="https://turhe123.github.io/plain-calculator-history/icon.svg" width="28" alt=""> | **[Simple Calculator](https://github.com/turhe123/plain-calculator-history)** | A clean everyday calculator with a saved history of your calculations, no ads. | Calculator Plus and similar free calculators | [Website](https://turhe123.github.io/plain-calculator-history/) · [APK](https://github.com/turhe123/plain-calculator-history/releases/latest/download/plain-calculator-history.apk) · [Obtainium](https://apps.obtainium.imranr.dev/redirect?r=obtainium://add/https://github.com/turhe123/plain-calculator-history) |
 
 ## Timers & Clocks
 
 | | App | What it does | Free alternative to | Links |
 |---|---|---|---|---|
+| <img src="https://turhe123.github.io/multi-kitchen-timers/icon.svg" width="28" alt=""> | **[Kitchen Timers](https://github.com/turhe123/multi-kitchen-timers)** | Run several named countdown timers at once and get an alert when each one finishes. | Kitchen Timer apps such as Cooking Timer and Multi Timer | [Website](https://turhe123.github.io/multi-kitchen-timers/) · [APK](https://github.com/turhe123/multi-kitchen-timers/releases/latest/download/multi-kitchen-timers.apk) · [Obtainium](https://apps.obtainium.imranr.dev/redirect?r=obtainium://add/https://github.com/turhe123/multi-kitchen-timers) |
+| <img src="https://turhe123.github.io/plain-alarm-clock/icon.svg" width="28" alt=""> | **[Plain Alarm Clock](https://github.com/turhe123/plain-alarm-clock)** | Set wake-up alarms with repeat days and snooze, with no ads and no account. | Alarm Clock Xtreme | [Website](https://turhe123.github.io/plain-alarm-clock/) · [APK](https://github.com/turhe123/plain-alarm-clock/releases/latest/download/plain-alarm-clock.apk) · [Obtainium](https://apps.obtainium.imranr.dev/redirect?r=obtainium://add/https://github.com/turhe123/plain-alarm-clock) |
 | <img src="https://turhe123.github.io/round-rest-timer/icon.svg" width="28" alt=""> | **[Round Rest Timer](https://github.com/turhe123/round-rest-timer)** | Set work time, rest time and rounds, then start a clear countdown with a vibration at every change. | Interval Timer apps such as Interval Timer - HIIT Workout Timer | [Website](https://turhe123.github.io/round-rest-timer/) · [APK](https://github.com/turhe123/round-rest-timer/releases/latest/download/round-rest-timer.apk) · [Obtainium](https://apps.obtainium.imranr.dev/redirect?r=obtainium://add/https://github.com/turhe123/round-rest-timer) |
 | <img src="https://turhe123.github.io/simple-lap-stopwatch/icon.svg" width="28" alt=""> | **[Simple Lap Stopwatch](https://github.com/turhe123/simple-lap-stopwatch)** | A big start and stop stopwatch with lap times, no ads and no permissions. | Stopwatch Timer apps on Google Play | [Website](https://turhe123.github.io/simple-lap-stopwatch/) · [APK](https://github.com/turhe123/simple-lap-stopwatch/releases/latest/download/simple-lap-stopwatch.apk) · [Obtainium](https://apps.obtainium.imranr.dev/redirect?r=obtainium://add/https://github.com/turhe123/simple-lap-stopwatch) |
 
@@ -65,6 +69,7 @@ The most downloaded and starred apps so far. The full catalog is below.
 | | App | What it does | Free alternative to | Links |
 |---|---|---|---|---|
 | <img src="https://turhe123.github.io/plain-shopping-list/icon.svg" width="28" alt=""> | **[Plain Shopping List](https://github.com/turhe123/plain-shopping-list)** | Type items, tick them off in the store, and clear what you bought, with no account and no ads. | Bring! Shopping List and Out of Milk | [Website](https://turhe123.github.io/plain-shopping-list/) · [APK](https://github.com/turhe123/plain-shopping-list/releases/latest/download/plain-shopping-list.apk) · [Obtainium](https://apps.obtainium.imranr.dev/redirect?r=obtainium://add/https://github.com/turhe123/plain-shopping-list) |
+| <img src="https://turhe123.github.io/simple-spend-log/icon.svg" width="28" alt=""> | **[Simple Expense Log](https://github.com/turhe123/simple-spend-log)** | Log what you spend each day, see this month's total by category, with no account and no ads. | Daily Expense Manager and Expense Tracker apps | [Website](https://turhe123.github.io/simple-spend-log/) · [APK](https://github.com/turhe123/simple-spend-log/releases/latest/download/simple-spend-log.apk) · [Obtainium](https://apps.obtainium.imranr.dev/redirect?r=obtainium://add/https://github.com/turhe123/simple-spend-log) |
 | <img src="https://turhe123.github.io/tip-bill-split/icon.svg" width="28" alt=""> | **[Tip Bill Split](https://github.com/turhe123/tip-bill-split)** | Enter the bill, pick a tip, split it between people and see what each person pays. | Tip Calculator and Bill Split apps such as Tip Calculator - Bill Splitter by various publishers | [Website](https://turhe123.github.io/tip-bill-split/) · [APK](https://github.com/turhe123/tip-bill-split/releases/latest/download/tip-bill-split.apk) · [Obtainium](https://apps.obtainium.imranr.dev/redirect?r=obtainium://add/https://github.com/turhe123/tip-bill-split) |
 
 ## How these were built
