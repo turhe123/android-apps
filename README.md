@@ -1,4 +1,4 @@
-# 16 free, open-source Android apps
+# 21 free, open-source Android apps
 
 Small everyday Android apps with no ads, no trackers, no accounts and no internet permission. Every app is free, MIT licensed, works offline and runs on Android 8 or newer. Each one is a free alternative to an ad-supported or paywalled app you may already know.
 
@@ -17,19 +17,22 @@ The most downloaded and starred apps so far. The full catalog is below.
 
 |  |  |  |
 |---|---|---|
-| [<img src="https://turhe123.github.io/daily-water-log/screenshots/01-today.png" width="260" alt="Water Drink Log main screen">](https://turhe123.github.io/daily-water-log/) | [<img src="https://turhe123.github.io/plain-shopping-list/screenshots/01-empty.png" width="260" alt="Plain Shopping List main screen">](https://turhe123.github.io/plain-shopping-list/) | [<img src="https://turhe123.github.io/round-rest-timer/screenshots/01-presets-empty.png" width="260" alt="Round Rest Timer main screen">](https://turhe123.github.io/round-rest-timer/) |
-| **[Water Drink Log](https://turhe123.github.io/daily-water-log/)**<br>Tap to log each glass, see today's total against your goal, and get gentle reminders without ads. | **[Plain Shopping List](https://turhe123.github.io/plain-shopping-list/)**<br>Type items, tick them off in the store, and clear what you bought, with no account and no ads. | **[Round Rest Timer](https://turhe123.github.io/round-rest-timer/)**<br>Set work time, rest time and rounds, then start a clear countdown with a vibration at every change. |
-| [<img src="https://turhe123.github.io/quick-unit-convert/screenshots/01-temperature.png" width="260" alt="Quick Unit Convert main screen">](https://turhe123.github.io/quick-unit-convert/) | [<img src="https://turhe123.github.io/tip-bill-split/screenshots/01-four-people.png" width="260" alt="Tip Bill Split main screen">](https://turhe123.github.io/tip-bill-split/) | [<img src="https://turhe123.github.io/loan-payment-planner/screenshots/01-result.png" width="260" alt="Loan Payment Planner main screen">](https://turhe123.github.io/loan-payment-planner/) |
-| **[Quick Unit Convert](https://turhe123.github.io/quick-unit-convert/)**<br>Convert length, weight, temperature, volume and more instantly, offline and without ads. | **[Tip Bill Split](https://turhe123.github.io/tip-bill-split/)**<br>Enter the bill, pick a tip, split it between people and see what each person pays. | **[Loan Payment Planner](https://turhe123.github.io/loan-payment-planner/)**<br>Enter loan amount, rate and years to see the monthly payment, total interest and a payment schedule. |
+| [<img src="https://turhe123.github.io/daily-water-log/screenshots/01-today.png" width="260" alt="Water Drink Log main screen">](https://turhe123.github.io/daily-water-log/) | [<img src="https://turhe123.github.io/plain-shopping-list/screenshots/01-empty.png" width="260" alt="Plain Shopping List main screen">](https://turhe123.github.io/plain-shopping-list/) | [<img src="https://turhe123.github.io/plain-alarm-clock/screenshots/01-empty-list.png" width="260" alt="Plain Alarm Clock main screen">](https://turhe123.github.io/plain-alarm-clock/) |
+| **[Water Drink Log](https://turhe123.github.io/daily-water-log/)**<br>Tap to log each glass, see today's total against your goal, and get gentle reminders without ads. | **[Plain Shopping List](https://turhe123.github.io/plain-shopping-list/)**<br>Type items, tick them off in the store, and clear what you bought, with no account and no ads. | **[Plain Alarm Clock](https://turhe123.github.io/plain-alarm-clock/)**<br>Set wake-up alarms with repeat days and snooze, with no ads and no account. |
+| [<img src="https://turhe123.github.io/simple-spend-log/screenshots/01-empty.png" width="260" alt="Simple Expense Log main screen">](https://turhe123.github.io/simple-spend-log/) | [<img src="https://turhe123.github.io/round-rest-timer/screenshots/01-presets-empty.png" width="260" alt="Round Rest Timer main screen">](https://turhe123.github.io/round-rest-timer/) | [<img src="https://turhe123.github.io/quick-unit-convert/screenshots/01-temperature.png" width="260" alt="Quick Unit Convert main screen">](https://turhe123.github.io/quick-unit-convert/) |
+| **[Simple Expense Log](https://turhe123.github.io/simple-spend-log/)**<br>Log what you spend each day, see this month's total by category, with no account and no ads. | **[Round Rest Timer](https://turhe123.github.io/round-rest-timer/)**<br>Set work time, rest time and rounds, then start a clear countdown with a vibration at every change. | **[Quick Unit Convert](https://turhe123.github.io/quick-unit-convert/)**<br>Convert length, weight, temperature, volume and more instantly, offline and without ads. |
 <!-- picks:end -->
 
 ## Contents
 
 - [Calculators & Converters](#calculators-converters) (5)
-- [Timers & Clocks](#timers-clocks) (4)
+- [Timers & Clocks](#timers-clocks) (5)
 - [Notes & Lists](#notes-lists) (2)
-- [Health & Habits](#health-habits) (2)
+- [Health & Habits](#health-habits) (3)
 - [Money & Shopping](#money-shopping) (3)
+- [Text & Writing](#text-writing) (1)
+- [Random & Decisions](#random-decisions) (1)
+- [Learning & Focus](#learning-focus) (1)
 
 ## Calculators & Converters
 
@@ -45,6 +48,7 @@ The most downloaded and starred apps so far. The full catalog is below.
 
 | | App | What it does | Free alternative to | Links |
 |---|---|---|---|---|
+| <img src="https://turhe123.github.io/days-until-event/icon.svg" width="28" alt=""> | **[Days Until Event](https://github.com/turhe123/days-until-event)** | Add events like holidays or birthdays and see how many days are left, with no ads. | Countdown apps | [Website](https://turhe123.github.io/days-until-event/) · [APK](https://github.com/turhe123/days-until-event/releases/latest/download/days-until-event.apk) · [Obtainium](https://apps.obtainium.imranr.dev/redirect?r=obtainium://add/https://github.com/turhe123/days-until-event) |
 | <img src="https://turhe123.github.io/multi-kitchen-timers/icon.svg" width="28" alt=""> | **[Kitchen Timers](https://github.com/turhe123/multi-kitchen-timers)** | Run several named countdown timers at once and get an alert when each one finishes. | Kitchen Timer apps such as Cooking Timer and Multi Timer | [Website](https://turhe123.github.io/multi-kitchen-timers/) · [APK](https://github.com/turhe123/multi-kitchen-timers/releases/latest/download/multi-kitchen-timers.apk) · [Obtainium](https://apps.obtainium.imranr.dev/redirect?r=obtainium://add/https://github.com/turhe123/multi-kitchen-timers) |
 | <img src="https://turhe123.github.io/plain-alarm-clock/icon.svg" width="28" alt=""> | **[Plain Alarm Clock](https://github.com/turhe123/plain-alarm-clock)** | Set wake-up alarms with repeat days and snooze, with no ads and no account. | Alarm Clock Xtreme | [Website](https://turhe123.github.io/plain-alarm-clock/) · [APK](https://github.com/turhe123/plain-alarm-clock/releases/latest/download/plain-alarm-clock.apk) · [Obtainium](https://apps.obtainium.imranr.dev/redirect?r=obtainium://add/https://github.com/turhe123/plain-alarm-clock) |
 | <img src="https://turhe123.github.io/round-rest-timer/icon.svg" width="28" alt=""> | **[Round Rest Timer](https://github.com/turhe123/round-rest-timer)** | Set work time, rest time and rounds, then start a clear countdown with a vibration at every change. | Interval Timer apps such as Interval Timer - HIIT Workout Timer | [Website](https://turhe123.github.io/round-rest-timer/) · [APK](https://github.com/turhe123/round-rest-timer/releases/latest/download/round-rest-timer.apk) · [Obtainium](https://apps.obtainium.imranr.dev/redirect?r=obtainium://add/https://github.com/turhe123/round-rest-timer) |
@@ -61,6 +65,7 @@ The most downloaded and starred apps so far. The full catalog is below.
 
 | | App | What it does | Free alternative to | Links |
 |---|---|---|---|---|
+| <img src="https://turhe123.github.io/daily-habit-streaks/icon.svg" width="28" alt=""> | **[Daily Habit Streaks](https://github.com/turhe123/daily-habit-streaks)** | Tick off your daily habits and watch your streak grow, with no account and no limit. | Habit tracker apps | [Website](https://turhe123.github.io/daily-habit-streaks/) · [APK](https://github.com/turhe123/daily-habit-streaks/releases/latest/download/daily-habit-streaks.apk) · [Obtainium](https://apps.obtainium.imranr.dev/redirect?r=obtainium://add/https://github.com/turhe123/daily-habit-streaks) |
 | <img src="https://turhe123.github.io/daily-pill-reminder/icon.svg" width="28" alt=""> | **[Daily Pill Reminder](https://github.com/turhe123/daily-pill-reminder)** | Set daily medicine times, get a notification, and tick off each dose, all offline. | Medisafe and Pill Reminder apps | [Website](https://turhe123.github.io/daily-pill-reminder/) · [APK](https://github.com/turhe123/daily-pill-reminder/releases/latest/download/daily-pill-reminder.apk) · [Obtainium](https://apps.obtainium.imranr.dev/redirect?r=obtainium://add/https://github.com/turhe123/daily-pill-reminder) |
 | <img src="https://turhe123.github.io/daily-water-log/icon.svg" width="28" alt=""> | **[Water Drink Log](https://github.com/turhe123/daily-water-log)** | Tap to log each glass, see today's total against your goal, and get gentle reminders without ads. | Water Drink Reminder apps | [Website](https://turhe123.github.io/daily-water-log/) · [APK](https://github.com/turhe123/daily-water-log/releases/latest/download/daily-water-log.apk) · [Obtainium](https://apps.obtainium.imranr.dev/redirect?r=obtainium://add/https://github.com/turhe123/daily-water-log) |
 
@@ -71,6 +76,24 @@ The most downloaded and starred apps so far. The full catalog is below.
 | <img src="https://turhe123.github.io/plain-shopping-list/icon.svg" width="28" alt=""> | **[Plain Shopping List](https://github.com/turhe123/plain-shopping-list)** | Type items, tick them off in the store, and clear what you bought, with no account and no ads. | Bring! Shopping List and Out of Milk | [Website](https://turhe123.github.io/plain-shopping-list/) · [APK](https://github.com/turhe123/plain-shopping-list/releases/latest/download/plain-shopping-list.apk) · [Obtainium](https://apps.obtainium.imranr.dev/redirect?r=obtainium://add/https://github.com/turhe123/plain-shopping-list) |
 | <img src="https://turhe123.github.io/simple-spend-log/icon.svg" width="28" alt=""> | **[Simple Expense Log](https://github.com/turhe123/simple-spend-log)** | Log what you spend each day, see this month's total by category, with no account and no ads. | Daily Expense Manager and Expense Tracker apps | [Website](https://turhe123.github.io/simple-spend-log/) · [APK](https://github.com/turhe123/simple-spend-log/releases/latest/download/simple-spend-log.apk) · [Obtainium](https://apps.obtainium.imranr.dev/redirect?r=obtainium://add/https://github.com/turhe123/simple-spend-log) |
 | <img src="https://turhe123.github.io/tip-bill-split/icon.svg" width="28" alt=""> | **[Tip Bill Split](https://github.com/turhe123/tip-bill-split)** | Enter the bill, pick a tip, split it between people and see what each person pays. | Tip Calculator and Bill Split apps such as Tip Calculator - Bill Splitter by various publishers | [Website](https://turhe123.github.io/tip-bill-split/) · [APK](https://github.com/turhe123/tip-bill-split/releases/latest/download/tip-bill-split.apk) · [Obtainium](https://apps.obtainium.imranr.dev/redirect?r=obtainium://add/https://github.com/turhe123/tip-bill-split) |
+
+## Text & Writing
+
+| | App | What it does | Free alternative to | Links |
+|---|---|---|---|---|
+| <img src="https://turhe123.github.io/plain-word-counter/icon.svg" width="28" alt=""> | **[Word Count Pad](https://github.com/turhe123/plain-word-counter)** | Type or paste text and see words, characters, sentences and reading time live, offline. | Word Counter apps | [Website](https://turhe123.github.io/plain-word-counter/) · [APK](https://github.com/turhe123/plain-word-counter/releases/latest/download/plain-word-counter.apk) · [Obtainium](https://apps.obtainium.imranr.dev/redirect?r=obtainium://add/https://github.com/turhe123/plain-word-counter) |
+
+## Random & Decisions
+
+| | App | What it does | Free alternative to | Links |
+|---|---|---|---|---|
+| <img src="https://turhe123.github.io/coin-dice-roller/icon.svg" width="28" alt=""> | **[Coin And Dice](https://github.com/turhe123/coin-dice-roller)** | Flip a coin or roll one to six dice with a single tap, with no ads and no internet. | Coin Flip and Dice Roller apps | [Website](https://turhe123.github.io/coin-dice-roller/) · [APK](https://github.com/turhe123/coin-dice-roller/releases/latest/download/coin-dice-roller.apk) · [Obtainium](https://apps.obtainium.imranr.dev/redirect?r=obtainium://add/https://github.com/turhe123/coin-dice-roller) |
+
+## Learning & Focus
+
+| | App | What it does | Free alternative to | Links |
+|---|---|---|---|---|
+| <img src="https://turhe123.github.io/simple-flash-cards/icon.svg" width="28" alt=""> | **[Simple Flash Cards](https://github.com/turhe123/simple-flash-cards)** | Make decks of question and answer cards and quiz yourself offline, with no account or ads. | Flashcard apps | [Website](https://turhe123.github.io/simple-flash-cards/) · [APK](https://github.com/turhe123/simple-flash-cards/releases/latest/download/simple-flash-cards.apk) · [Obtainium](https://apps.obtainium.imranr.dev/redirect?r=obtainium://add/https://github.com/turhe123/simple-flash-cards) |
 
 ## How these were built
 
