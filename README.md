@@ -1,4 +1,4 @@
-# 38 free, open-source Android apps
+# 43 free, open-source Android apps
 
 Small everyday Android apps with no ads, no trackers, no accounts and no internet permission. Every app is free, MIT licensed, works offline and runs on Android 8 or newer. Each one is a free alternative to an ad-supported or paywalled app you may already know.
 
@@ -17,21 +17,21 @@ The most downloaded and starred apps so far. The full catalog is below.
 
 |  |  |  |
 |---|---|---|
-| [<img src="https://turhe123.github.io/daily-water-log/screenshots/01-today.png" width="260" alt="Water Drink Log main screen">](https://turhe123.github.io/daily-water-log/) | [<img src="https://turhe123.github.io/quick-sale-price/screenshots/01-basic.png" width="260" alt="Sale Price Calculator main screen">](https://turhe123.github.io/quick-sale-price/) | [<img src="https://turhe123.github.io/plain-shopping-list/screenshots/01-empty.png" width="260" alt="Plain Shopping List main screen">](https://turhe123.github.io/plain-shopping-list/) |
-| **[Water Drink Log](https://turhe123.github.io/daily-water-log/)**<br>Tap to log each glass, see today's total against your goal, and get gentle reminders without ads. | **[Sale Price Calculator](https://turhe123.github.io/quick-sale-price/)**<br>Enter a price and a discount percent to see the sale price and exactly how much you save. | **[Plain Shopping List](https://turhe123.github.io/plain-shopping-list/)**<br>Type items, tick them off in the store, and clear what you bought, with no account and no ads. |
-| [<img src="https://turhe123.github.io/plain-alarm-clock/screenshots/01-empty-list.png" width="260" alt="Plain Alarm Clock main screen">](https://turhe123.github.io/plain-alarm-clock/) | [<img src="https://turhe123.github.io/simple-spend-log/screenshots/01-empty.png" width="260" alt="Simple Expense Log main screen">](https://turhe123.github.io/simple-spend-log/) | [<img src="https://turhe123.github.io/plain-word-counter/screenshots/01-hello.png" width="260" alt="Word Count Pad main screen">](https://turhe123.github.io/plain-word-counter/) |
-| **[Plain Alarm Clock](https://turhe123.github.io/plain-alarm-clock/)**<br>Set wake-up alarms with repeat days and snooze, with no ads and no account. | **[Simple Expense Log](https://turhe123.github.io/simple-spend-log/)**<br>Log what you spend each day, see this month's total by category, with no account and no ads. | **[Word Count Pad](https://turhe123.github.io/plain-word-counter/)**<br>Type or paste text and see words, characters, sentences and reading time live, offline. |
+| [<img src="https://turhe123.github.io/daily-water-log/screenshots/01-today.png" width="260" alt="Water Drink Log main screen">](https://turhe123.github.io/daily-water-log/) | [<img src="https://turhe123.github.io/quick-sale-price/screenshots/01-basic.png" width="260" alt="Sale Price Calculator main screen">](https://turhe123.github.io/quick-sale-price/) | [<img src="https://turhe123.github.io/money-owed-ledger/screenshots/01-main.png" width="260" alt="Money Owed List main screen">](https://turhe123.github.io/money-owed-ledger/) |
+| **[Water Drink Log](https://turhe123.github.io/daily-water-log/)**<br>Tap to log each glass, see today's total against your goal, and get gentle reminders without ads. | **[Sale Price Calculator](https://turhe123.github.io/quick-sale-price/)**<br>Enter a price and a discount percent to see the sale price and exactly how much you save. | **[Money Owed List](https://turhe123.github.io/money-owed-ledger/)**<br>Track who owes you and who you owe, record payments, and see what is left, with no ads. |
+| [<img src="https://turhe123.github.io/plain-shopping-list/screenshots/01-empty.png" width="260" alt="Plain Shopping List main screen">](https://turhe123.github.io/plain-shopping-list/) | [<img src="https://turhe123.github.io/plain-alarm-clock/screenshots/01-empty-list.png" width="260" alt="Plain Alarm Clock main screen">](https://turhe123.github.io/plain-alarm-clock/) | [<img src="https://turhe123.github.io/simple-spend-log/screenshots/01-empty.png" width="260" alt="Simple Expense Log main screen">](https://turhe123.github.io/simple-spend-log/) |
+| **[Plain Shopping List](https://turhe123.github.io/plain-shopping-list/)**<br>Type items, tick them off in the store, and clear what you bought, with no account and no ads. | **[Plain Alarm Clock](https://turhe123.github.io/plain-alarm-clock/)**<br>Set wake-up alarms with repeat days and snooze, with no ads and no account. | **[Simple Expense Log](https://turhe123.github.io/simple-spend-log/)**<br>Log what you spend each day, see this month's total by category, with no account and no ads. |
 <!-- picks:end -->
 
 ## Contents
 
 - [Calculators & Converters](#calculators-converters) (8)
 - [Timers & Clocks](#timers-clocks) (7)
-- [Notes & Lists](#notes-lists) (3)
+- [Notes & Lists](#notes-lists) (5)
 - [Health & Habits](#health-habits) (5)
-- [Money & Shopping](#money-shopping) (6)
-- [Text & Writing](#text-writing) (1)
-- [Everyday Tools](#everyday-tools) (2)
+- [Money & Shopping](#money-shopping) (7)
+- [Text & Writing](#text-writing) (2)
+- [Everyday Tools](#everyday-tools) (3)
 - [Random & Decisions](#random-decisions) (4)
 - [Learning & Focus](#learning-focus) (2)
 
@@ -65,8 +65,10 @@ The most downloaded and starred apps so far. The full catalog is below.
 | | App | What it does | Free alternative to | Links |
 |---|---|---|---|---|
 | <img src="https://turhe123.github.io/plain-task-list/icon.svg" width="28" alt=""> | **[Plain Daily Tasks](https://github.com/turhe123/plain-task-list)** | A private to-do list with due dates and reminders, with no account and no ads. | Any.do and Microsoft To Do style task apps | [Website](https://turhe123.github.io/plain-task-list/) · [APK](https://github.com/turhe123/plain-task-list/releases/latest/download/plain-task-list.apk) · [Obtainium](https://apps.obtainium.imranr.dev/redirect?r=obtainium://add/https://github.com/turhe123/plain-task-list) |
+| <img src="https://turhe123.github.io/plain-recipe-box/icon.svg" width="28" alt=""> | **[Plain Recipe Box](https://github.com/turhe123/plain-recipe-box)** | Save your own recipes with ingredients and steps, search them fast, and keep them offline with no ads. | Paprika Recipe Manager and Yummly | [Website](https://turhe123.github.io/plain-recipe-box/) · [APK](https://github.com/turhe123/plain-recipe-box/releases/latest/download/plain-recipe-box.apk) · [Obtainium](https://apps.obtainium.imranr.dev/redirect?r=obtainium://add/https://github.com/turhe123/plain-recipe-box) |
 | <img src="https://turhe123.github.io/private-day-journal/icon.svg" width="28" alt=""> | **[Private Day Journal](https://github.com/turhe123/private-day-journal)** | Write one diary entry per day and flip back through past days, private and offline. | Day One, Diary with lock and Journal apps | [Website](https://turhe123.github.io/private-day-journal/) · [APK](https://github.com/turhe123/private-day-journal/releases/latest/download/private-day-journal.apk) · [Obtainium](https://apps.obtainium.imranr.dev/redirect?r=obtainium://add/https://github.com/turhe123/private-day-journal) |
 | <img src="https://turhe123.github.io/quick-note-pad/icon.svg" width="28" alt=""> | **[Quick Note Pad](https://github.com/turhe123/quick-note-pad)** | Write, search and keep notes on your phone with no account, no ads and no internet. | Notepad and Simple Notes apps on Google Play | [Website](https://turhe123.github.io/quick-note-pad/) · [APK](https://github.com/turhe123/quick-note-pad/releases/latest/download/quick-note-pad.apk) · [Obtainium](https://apps.obtainium.imranr.dev/redirect?r=obtainium://add/https://github.com/turhe123/quick-note-pad) |
+| <img src="https://turhe123.github.io/trip-packing-list/icon.svg" width="28" alt=""> | **[Trip Packing List](https://github.com/turhe123/trip-packing-list)** | Make a packing checklist for each trip, tick items as they go in the bag, and reuse lists next time. | PackPoint and Packing Pro style trip packing apps | [Website](https://turhe123.github.io/trip-packing-list/) · [APK](https://github.com/turhe123/trip-packing-list/releases/latest/download/trip-packing-list.apk) · [Obtainium](https://apps.obtainium.imranr.dev/redirect?r=obtainium://add/https://github.com/turhe123/trip-packing-list) |
 
 ## Health & Habits
 
@@ -82,6 +84,7 @@ The most downloaded and starred apps so far. The full catalog is below.
 
 | | App | What it does | Free alternative to | Links |
 |---|---|---|---|---|
+| <img src="https://turhe123.github.io/better-buy-compare/icon.svg" width="28" alt=""> | **[Better Buy Compare](https://github.com/turhe123/better-buy-compare)** | Enter price and size of two or more products to see which one is cheaper per unit. | Unit Price Calculator and Price Compare apps | [Website](https://turhe123.github.io/better-buy-compare/) · [APK](https://github.com/turhe123/better-buy-compare/releases/latest/download/better-buy-compare.apk) · [Obtainium](https://apps.obtainium.imranr.dev/redirect?r=obtainium://add/https://github.com/turhe123/better-buy-compare) |
 | <img src="https://turhe123.github.io/car-fuel-log/icon.svg" width="28" alt=""> | **[Car Fuel Log](https://github.com/turhe123/car-fuel-log)** | Log each fill-up and see your fuel economy and monthly fuel cost, with no ads or account. | Fuelio and Drivvo style fuel and mileage log apps | [Website](https://turhe123.github.io/car-fuel-log/) · [APK](https://github.com/turhe123/car-fuel-log/releases/latest/download/car-fuel-log.apk) · [Obtainium](https://apps.obtainium.imranr.dev/redirect?r=obtainium://add/https://github.com/turhe123/car-fuel-log) |
 | <img src="https://turhe123.github.io/money-owed-ledger/icon.svg" width="28" alt=""> | **[Money Owed List](https://github.com/turhe123/money-owed-ledger)** | Track who owes you and who you owe, record payments, and see what is left, with no ads. | IOU and Money Lent debt tracker apps such as IOU Debt Tracker | [Website](https://turhe123.github.io/money-owed-ledger/) · [APK](https://github.com/turhe123/money-owed-ledger/releases/latest/download/money-owed-ledger.apk) · [Obtainium](https://apps.obtainium.imranr.dev/redirect?r=obtainium://add/https://github.com/turhe123/money-owed-ledger) |
 | <img src="https://turhe123.github.io/plain-shopping-list/icon.svg" width="28" alt=""> | **[Plain Shopping List](https://github.com/turhe123/plain-shopping-list)** | Type items, tick them off in the store, and clear what you bought, with no account and no ads. | Bring! Shopping List and Out of Milk | [Website](https://turhe123.github.io/plain-shopping-list/) · [APK](https://github.com/turhe123/plain-shopping-list/releases/latest/download/plain-shopping-list.apk) · [Obtainium](https://apps.obtainium.imranr.dev/redirect?r=obtainium://add/https://github.com/turhe123/plain-shopping-list) |
@@ -93,6 +96,7 @@ The most downloaded and starred apps so far. The full catalog is below.
 
 | | App | What it does | Free alternative to | Links |
 |---|---|---|---|---|
+| <img src="https://turhe123.github.io/easy-text-case/icon.svg" width="28" alt=""> | **[Easy Text Case](https://github.com/turhe123/easy-text-case)** | Paste text and switch it to upper, lower, title or sentence case with one tap, then copy it. | Text Converter and Case Converter apps | [Website](https://turhe123.github.io/easy-text-case/) · [APK](https://github.com/turhe123/easy-text-case/releases/latest/download/easy-text-case.apk) · [Obtainium](https://apps.obtainium.imranr.dev/redirect?r=obtainium://add/https://github.com/turhe123/easy-text-case) |
 | <img src="https://turhe123.github.io/plain-word-counter/icon.svg" width="28" alt=""> | **[Word Count Pad](https://github.com/turhe123/plain-word-counter)** | Type or paste text and see words, characters, sentences and reading time live, offline. | Word Counter apps | [Website](https://turhe123.github.io/plain-word-counter/) · [APK](https://github.com/turhe123/plain-word-counter/releases/latest/download/plain-word-counter.apk) · [Obtainium](https://apps.obtainium.imranr.dev/redirect?r=obtainium://add/https://github.com/turhe123/plain-word-counter) |
 
 ## Everyday Tools
@@ -101,6 +105,7 @@ The most downloaded and starred apps so far. The full catalog is below.
 |---|---|---|---|---|
 | <img src="https://turhe123.github.io/easy-password-maker/icon.svg" width="28" alt=""> | **[Easy Password Maker](https://github.com/turhe123/easy-password-maker)** | Make strong random passwords with the length and character types you choose, then copy them, offline. | Password generator apps | [Website](https://turhe123.github.io/easy-password-maker/) · [APK](https://github.com/turhe123/easy-password-maker/releases/latest/download/easy-password-maker.apk) · [Obtainium](https://apps.obtainium.imranr.dev/redirect?r=obtainium://add/https://github.com/turhe123/easy-password-maker) |
 | <img src="https://turhe123.github.io/game-score-keeper/icon.svg" width="28" alt=""> | **[Game Score Keeper](https://github.com/turhe123/game-score-keeper)** | Keep score for card games, board games and sports with big plus and minus buttons, no ads. | Score Keeper and Scoreboard apps such as Scoreboard Pro and Game Score Keeper | [Website](https://turhe123.github.io/game-score-keeper/) · [APK](https://github.com/turhe123/game-score-keeper/releases/latest/download/game-score-keeper.apk) · [Obtainium](https://apps.obtainium.imranr.dev/redirect?r=obtainium://add/https://github.com/turhe123/game-score-keeper) |
+| <img src="https://turhe123.github.io/simple-meal-week/icon.svg" width="28" alt=""> | **[Simple Meal Week](https://github.com/turhe123/simple-meal-week)** | Plan what to eat for each day of the week by typing meals into breakfast, lunch and dinner slots. | Mealime and Plan to Eat style meal planners | [Website](https://turhe123.github.io/simple-meal-week/) · [APK](https://github.com/turhe123/simple-meal-week/releases/latest/download/simple-meal-week.apk) · [Obtainium](https://apps.obtainium.imranr.dev/redirect?r=obtainium://add/https://github.com/turhe123/simple-meal-week) |
 
 ## Random & Decisions
 
